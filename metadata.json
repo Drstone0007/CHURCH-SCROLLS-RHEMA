@@ -1,0 +1,5 @@
+{
+  "name": "VerseListener",
+  "description": "Real-time speech-to-text with automatic Bible verse detection, local KJV scripture preview, contextual passage matching, and presentation cue export.",
+  "requestFramePermissions": ["microphone"]
+}
